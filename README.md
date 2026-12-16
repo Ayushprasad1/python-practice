@@ -1,2 +1,2 @@
 # python-practice
-problems solved during python programming practice
+Problems solved during python programming practice 
