@@ -1,0 +1,3 @@
+hi
+my name is ayush
+i am practicing python
